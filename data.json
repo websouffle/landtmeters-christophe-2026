@@ -1,0 +1,61 @@
+{
+  "name": "Landtmeters Christophe",
+  "id1": "Tenneville",
+  "id2": "L1124927",
+  "slug": "Landtmeters+Christophe",
+  "url": "https://www.goudengids.be/bedrijf/Tenneville/L1124927/Landtmeters+Christophe/",
+  "email": "landtmeters@skynet.be",
+  "phone": "+3284457770",
+  "internationalPhone": "+3284457770",
+  "address": "Rue de la Vieille Eglise 1/A",
+  "postalCode": "6970",
+  "city": "Tenneville",
+  "vatNumber": "BE0666511645",
+  "foundingDate": "2017-01-01",
+  "employeeCount": "0 of onbekend",
+  "companyStatus": "Actieve dossier",
+  "kboUrl": "https://kbopub.economie.fgov.be/kbopub/toonondernemingps.html?lang=nl&ondernemingsnummer=0666511645",
+  "categories": [
+    "Elektriciens - Installateurs",
+    "Tenneville"
+  ],
+  "description": "Très connu dans le village, Philippe Landmeters peut faire tout ce que vous lui demandez. Ses conseils sont toujours de bon goût et il travaillse sur mesure. Je ne peux que le conseiller aussi.",
+  "reviewCount": 386785,
+  "openingHours": {
+    "monday": "7:30 - 16:30",
+    "tuesday": "7:30 - 16:30",
+    "wednesday": "7:30 - 16:30",
+    "thursday": "7:30 - 16:30",
+    "friday": "7:30 - 16:30",
+    "saturday": "Gesloten",
+    "sunday": "Gesloten"
+  },
+  "socialMedia": {
+    "facebook": "https://www.facebook.com/landtmetersmickael/?fref=ts"
+  },
+  "headerImage": "https://adserver.fcrmedia.com/www/images/43086a0c7888beb78a8318d1aaf89a65.png",
+  "galleryImages": [
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/466/062/466062379_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/462/508/462508468_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/460/747/460747771_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/460/360/460360096_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/452/914/452914450_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/452/914/452914774_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/457/381/457381588_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/460/575/460575358_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/457/362/457362505_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/457/362/457362529_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/456/733/456733471_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/456/509/456509050_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/455/919/455919193_coverimage.webp",
+    "https://i.fcrmedia.com/goudengids.be/images/w650/000/417/798/417798184_coverimage.webp"
+  ],
+  "searchKeyword": "dakwerkers",
+  "scrapedAt": "2026-01-19T16:46:42.676Z",
+  "region": "wallonia",
+  "preferredLanguage": "francais",
+  "referenceUrl": "https://www.goudengids.be/bedrijf/Tenneville/L1124927/Landtmeters+Christophe/",
+  "templateId": "C",
+  "seed": 1346692899,
+  "generatedAt": "2026-01-24T21:50:15.780Z"
+}
